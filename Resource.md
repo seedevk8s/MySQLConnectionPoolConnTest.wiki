@@ -1,0 +1,11 @@
+    <Resource
+      name="jdbc/mysql"
+      auth="Container"
+      type="javax.sql.DataSource"
+      driverClassName="com.mysql.jdbc.Driver"
+      url="jdbc:mysql://localhost/myintranet"
+      username="root"
+      password="interhouse"
+      maxActive="50"
+      maxWait="-1">
+    </Resource>	
